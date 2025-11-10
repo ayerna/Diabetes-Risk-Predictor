@@ -1,0 +1,17 @@
+# Python / Streamlit project gitignore
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.sqlite3
+.env
+.DS_Store
+.ipynb_checkpoints/
+# Streamlit cache (if any)
+.streamlit/logs/
+.streamlit/cache/
+# Reports and large artifacts (keep if you want to share)
+mlt report.pdf
+# Ignore local data variants if not needed
+# final dataset/diabetes_binary_health_indicators_BRFSS2015.csv
