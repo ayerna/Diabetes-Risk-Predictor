@@ -36,3 +36,5 @@ streamlit run app.py
 
 ## SHAP compatibility
 This app uses `shap.LinearExplainer` which is appropriate for scikit-learn `LogisticRegression`.
+## Deployed at
+https://diabetes-risk-predictor-ayerna.streamlit.app/
